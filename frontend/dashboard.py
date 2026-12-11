@@ -3,13 +3,10 @@ import streamlit as st
 import requests
 import plotly.graph_objects as go
 
-import os
+from PIL import Image
 
-API_URL = st.secrets.get(
-    "API_URL",
-    os.getenv("API_URL", "http://127.0.0.1:8000")
-).rstrip("/")
 
+API_URL = "http://127.0.0.1:8000"
 
 st.set_page_config(
     page_title="AI Demand Predictor",
